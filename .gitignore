@@ -1,0 +1,16 @@
+# Security
+.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# App specific
+uploads/
+*.index
+*_metadata.json
+rag_*.json
+
+# OS specific
+.DS_Store

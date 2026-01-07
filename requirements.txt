@@ -1,0 +1,8 @@
+streamlit
+numpy
+faiss-cpu
+tiktoken
+google-generativeai
+pypdf
+python-docx
+python-dotenv
